@@ -1,0 +1,7 @@
+import java.util.*;
+
+public class p1 {
+    public static void main(string args[]){
+        
+    }
+}
